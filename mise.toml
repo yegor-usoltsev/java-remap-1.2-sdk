@@ -1,5 +1,5 @@
 [tools]
-bun = "1.4"
+bun = "1.5.0"
 # main.js builds the upstream checkout with Maven and Java 8, matching the sync workflow.
 java = "zulu-8"
 maven = "3.9"
