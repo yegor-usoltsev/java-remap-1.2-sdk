@@ -1,8 +1,8 @@
 # java-remap-1.2-sdk
 
-A fork of [MoySklad's Java Remap 1.2 SDK](https://github.com/moysklad/java-remap-1.2-sdk), published to GitHub Packages so Java projects can consume it through Maven or Gradle.
+A fork of [MoySklad's Java Remap 1.2 SDK](https://github.com/moysklad/java-remap-1.2-sdk), published to GitHub Packages. The only change to its code: `Product` also has the fields `stock`, `reserve`, `inTransit` and `quantity`.
 
-New upstream tags (≥8.6) are automatically synced and published weekly.
+Upstream versions from 8.6 on that are on Maven Central are published here automatically once a week.
 
 ## Authentication
 
@@ -80,4 +80,4 @@ gpr.key=YOUR_GITHUB_TOKEN
 
 ## License
 
-The sync scripts and configuration in this repository are licensed under the [MIT License](LICENSE). The published SDK is MoySklad's code and remains under the Apache License 2.0 declared in the upstream [`pom.xml`](https://github.com/moysklad/java-remap-1.2-sdk/blob/master/pom.xml).
+The sync scripts and configuration in this repository are licensed under the [MIT License](LICENSE). The published SDK is MoySklad's code with the change above and remains under the Apache License 2.0 declared in the upstream [`pom.xml`](https://github.com/moysklad/java-remap-1.2-sdk/blob/master/pom.xml).

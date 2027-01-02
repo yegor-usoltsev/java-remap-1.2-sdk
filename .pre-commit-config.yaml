@@ -19,12 +19,8 @@ repos:
       - id: end-of-file-fixer
       - id: mixed-line-ending
         args: [--fix=lf]
-        # The macOS Icon pattern in .gitignore files ends with two carriage returns.
-        exclude: (^|/)(\.|dot_)gitignore(\.tmpl)?$
       - id: trailing-whitespace
         args: ["--markdown-linebreak-ext=md,mdx"]
-        # The macOS Icon pattern in .gitignore files ends with two carriage returns.
-        exclude: (^|/)(\.|dot_)gitignore(\.tmpl)?$
   - repo: https://github.com/yegor-usoltsev/pre-commit-hooks
     rev: v1.0.9
     hooks:
